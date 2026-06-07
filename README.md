@@ -1,4 +1,4 @@
-# Lab 9 – Analyse Dynamique et Audit d'Exposition Mobile (Drozer)
+# Analyse Dynamique et Audit d'Exposition Mobile (Drozer)
 
 ## Résumé exécutif
 Ce laboratoire porte sur l'audit dynamique de sécurité de l'application **VulnerableApp** en utilisant l'outil **Drozer**. L'objectif est d'explorer la surface d'attaque dynamique (IPC - Inter-Process Communication) pour identifier les composants Android exposés (Activities, Services, Receivers, Providers) et évaluer les failles de protection selon les standards **OWASP MASVS**.
